@@ -596,9 +596,28 @@ class Function:
         candidate_spans = [(b, f) for b, f, *_ in candidates]
         missing = [s for s in target_spans if s not in candidate_spans]
         extra = [s for s in candidate_spans if s not in target_spans]
-        need(not missing, 'unwind-coverage-missing',
-             f'{len(missing)} target .pdata entr(y/ies) in the range have no candidate counterpart')
-        need(not extra, 'unwind-coverage-extra', f'{len(extra)} candidate .pdata entr(y/ies) are absent from the target')
+
+        def target_flag(unwind_rva):
+            try:
+                head = self.image.read(unwind_rva, 1, 'target unwind flags')[1]
+            except Reject:
+                return ''
+            return ' (chain)' if (head[0] >> 3) & UNW_FLAG_CHAININFO else ''
+
+        def fmt_spans(spans, flags=None):
+            shown = [f'+0x{b:x}..+0x{f:x}{flags[(b, f)] if flags else ""}' for b, f in spans[:8]]
+            if len(spans) > 8:
+                shown.append(f'+{len(spans) - 8} more')
+            return ', '.join(shown) if shown else 'none'
+
+        if missing or extra:
+            t_flags = {(b, f): target_flag(u) for b, f, u in targets}
+            need(not missing, 'unwind-coverage-missing',
+                 f'{len(missing)} target .pdata entr(y/ies) in the range have no candidate counterpart '
+                 f'(missing: {fmt_spans(missing, t_flags)}; candidate: {fmt_spans(candidate_spans)})')
+            need(not extra, 'unwind-coverage-extra',
+                 f'{len(extra)} candidate .pdata entr(y/ies) are absent from the target '
+                 f'(extra: {fmt_spans(extra)}; target: {fmt_spans(target_spans, t_flags)})')
         for (begin, _, unwind_rva), (_, _, xsec, xoff) in zip(targets, candidates):
             what = f'unwind info for the entry at +0x{begin:x}'
             if xsec in self.bound:

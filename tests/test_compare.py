@@ -153,11 +153,11 @@ class ComparatorTests(unittest.TestCase):
 
     def test_omitted_exception_coverage_rejected(self):
         report = run(**fx.inputs(obj=fx.coff_object(unwind=False)))
-        self.assertRejected(report, 'unwind-coverage-missing')
+        self.assertRejected(report, 'unwind-coverage-missing', '+0x0..+0x1d')
 
     def test_extra_candidate_unwind_rejected(self):
         report = run(**fx.inputs(image=fx.pe_image(pdata=False)))
-        self.assertRejected(report, 'unwind-coverage-extra')
+        self.assertRejected(report, 'unwind-coverage-extra', '+0x0..+0x1d')
 
     def test_unwind_info_difference_rejected(self):
         # Same span, but the target records a 0x38-byte allocation.
