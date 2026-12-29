@@ -3,6 +3,7 @@
 // Source exposure: mixed. Drafted by claude-sonnet-5-5 from local instruction listings of the
 // pinned image, with the class layout from the header beside this file. Names are from CharmedBaryon/CommonLibSSE-NG b93280e (MIT) and meh321's Address Library name list; the powerof3
 // fork (GPL-3.0) uses the same ones. A byte match shows that this source and recipe produce the checked code; it does not verify the community names or that the original source looked like this.
+// 0x3b06b0 TESNPC::Function3b06b0
 // 0x3cd8d0 TESNPC::SetObjectVoiceType
 // 0x3afeb0 TESNPC::IsFemale
 // 0x3a4e00 TESNPC::GetRelationshipRankIndex
@@ -104,7 +105,6 @@ bool TESNPC::HasOverlays()
 	return originalRace && originalRace != race;
 }
 
-// 0x3b06b0 TESNPC::Function3b06b0
 // Function3b06b0: CRASHLOGGER_PDB(59818@2026.10.24)
 void TESNPC::Function3b06b0(bool a_reset)
 {
