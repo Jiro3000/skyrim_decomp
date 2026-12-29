@@ -8,5 +8,4 @@
 
 inline hkBaseObject::~hkBaseObject() {}
 
-// The compiler emits the static teardown for this global.
 hkBaseObject g_builtinClassList3260f78(nullptr, false);
