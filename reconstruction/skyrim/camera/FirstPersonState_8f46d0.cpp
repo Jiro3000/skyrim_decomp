@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // 0x8f46d0 FirstPersonState::Begin
+// CI hash: 0x8f46d0 ?Begin@FirstPersonState@@UEAAXXZ
 // Adapted bodies: none
 #include "FirstPersonState_8f46d0.h"
 

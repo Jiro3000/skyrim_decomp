@@ -104,6 +104,7 @@ bool TESNPC::HasOverlays()
 	return originalRace && originalRace != race;
 }
 
+// 0x3b06b0 TESNPC::Function3b06b0
 // Function3b06b0: CRASHLOGGER_PDB(59818@2026.10.24)
 void TESNPC::Function3b06b0(bool a_reset)
 {
