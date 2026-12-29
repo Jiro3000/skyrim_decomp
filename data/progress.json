@@ -124852,6 +124852,8 @@
 {"id":"sse-steam-1-7-104-0x15bb5f0","build_id":"sse-steam-1-7-104","rva":22787568,"size":393,"status":"matched","name":"Function15bb5f0","name_origin":"GUESS","name_source":"@b8ef8e45","owner":"claim-time","evidence":"reports/sse-steam-1-7-104/0x15bb5f0.json","report":"reports/sse-steam-1-7-104/0x15bb5f0.json"},
 {"id":"sse-steam-1-7-104-0x15d3ac0","build_id":"sse-steam-1-7-104","rva":22887104,"size":393,"status":"matched","name":"Function15d3ac0","name_origin":"GUESS","name_source":"@b8ef8e45","owner":"claim-time","evidence":"reports/sse-steam-1-7-104/0x15d3ac0.json","report":"reports/sse-steam-1-7-104/0x15d3ac0.json"},
 {"id":"sse-steam-1-7-104-0x15e3b50","build_id":"sse-steam-1-7-104","rva":22952784,"size":217,"status":"matched","name":"Function15e3b50","name_origin":"GUESS","name_source":"@b8ef8e45","owner":"claim-time","evidence":"reports/sse-steam-1-7-104/0x15e3b50.json","report":"reports/sse-steam-1-7-104/0x15e3b50.json"},
+{"id":"sse-steam-1-7-104-0x1ff5e0","build_id":"sse-steam-1-7-104","rva":2094560,"size":270,"status":"matched","name":"BGSDecalManager::Function1ff5e0","name_origin":"GUESS","name_source":"@a4e2287c","owner":"claim-time","evidence":"reports/sse-steam-1-7-104/0x1ff5e0.json","report":"reports/sse-steam-1-7-104/0x1ff5e0.json"},
+{"id":"sse-steam-1-7-104-0x691fe0","build_id":"sse-steam-1-7-104","rva":6889440,"size":280,"status":"matched","name":"Character::Function691fe0","name_origin":"GUESS","name_source":"@a4e2287c","owner":"claim-time","evidence":"reports/sse-steam-1-7-104/0x691fe0.json","report":"reports/sse-steam-1-7-104/0x691fe0.json"},
 {"id":"sse-steam-1-7-104-0x150390","build_id":"sse-steam-1-7-104","rva":1377168,"size":867,"status":"mapped","name":"BGSScene::Copy","name_origin":"CRASHLOGGER_PDB","name_source":"@@1899f86f","owner":"Jiro3000","evidence":"findings/crashlogger-residual-mapping.md"},
 {"id":"sse-steam-1-7-104-0x164630","build_id":"sse-steam-1-7-104","rva":1459760,"size":265,"status":"mapped","name":"ExtraDataList::IsWorn","name_origin":"CRASHLOGGER_PDB","name_source":"@@1899f86f","owner":"Jiro3000","evidence":"findings/crashlogger-residual-mapping.md"},
 {"id":"sse-steam-1-7-104-0x1675c0","build_id":"sse-steam-1-7-104","rva":1471936,"size":665,"status":"mapped","name":"ExtraDataList::SetLinkedRef","name_origin":"CRASHLOGGER_PDB","name_source":"@@1899f86f","owner":"Jiro3000","evidence":"findings/crashlogger-residual-mapping.md"},
@@ -125137,7 +125139,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-29T23:01:38Z",
+  "updated_at": "2026-12-29T23:11:39Z",
   "work_items": [
     {
       "id": "pin-target",
