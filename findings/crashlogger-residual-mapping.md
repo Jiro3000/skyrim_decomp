@@ -59,7 +59,6 @@ layouts remain open until reconstructed and compared.
 | 0x229900 | 278 | `InventoryEntryData::IsOwnedBy_Impl` |
 | 0x22da70 | 12666 | `InventoryChanges::RemoveItem` |
 | 0x232ac0 | 1282 | `InventoryChanges::InitScripts` |
-| 0x237410 | 169 | `InventoryChanges::AcceptWithType` |
 | 0x2374c0 | 1367 | `InventoryChanges::SetFavorite` |
 | 0x238940 | 2924 | `InventoryChanges::GetInventoryItemAt` |
 | 0x247d20 | 820 | `LocalMapCamera::ctor` |
@@ -76,7 +75,6 @@ layouts remain open until reconstructed and compared.
 | 0x2b09e0 | 1380 | `TESObjectLAND::GetColorAtPosition` |
 | 0x2b7f10 | 735 | `TESObjectCELL::~TESObjectCELL` |
 | 0x2cb300 | 488 | `TESObjectCELL::UpdateGrassFade` |
-| 0x2cb4f0 | 386 | `TESObjectCELL::ClearGrassFade` |
 | 0x2d64b0 | 340 | `BSFadeNode::IsFadeInProgress` |
 | 0x2dd930 | 842 | `TESObjectREFR::Predestroy` |
 | 0x2ddd00 | 661 | `hkMemorySystem::GetHeapStatistics` |
@@ -110,20 +108,15 @@ layouts remain open until reconstructed and compared.
 | 0x3e36b0 | 1131 | `TESRace::InitializeData` |
 | 0x3e5930 | 2327 | `TESRace::InitItemImpl` |
 | 0x3f1550 | 1592 | `TESTopicInfo::Load` |
-| 0x3f2180 | 300 | `TESTopicInfo::InitializeData` |
 | 0x3f6400 | 283 | `BGSAcousticSpaceListener::RemoveEntity` |
-| 0x3f6530 | 194 | `BGSAcousticSpaceListener::Entries_Clear` |
 | 0x3fa6a0 | 1514 | `CellMopp::BuildLandCollision` |
 | 0x40c220 | 2555 | `Clouds::Update` |
 | 0x40f530 | 435 | `Precipitation::SetupMask` |
 | 0x40f890 | 1582 | `Precipitation::PositionOcclusionCamera` |
 | 0x411ec0 | 2174 | `Sky::Update` |
 | 0x41f230 | 473 | `ActorValueOwner::GetShieldBashStagger` |
-| 0x426b60 | 243 | `ArrowProjectile::ClearDataComponent` |
-| 0x4323a0 | 260 | `bhkSPCollisionObject::AsTriShape` |
 | 0x4396a0 | 391 | `Explosion::GetTextForParsedSubTag` |
 | 0x49bc80 | 993 | `TESPackage::IsActorAtRefTarget` |
-| 0x4b0c40 | 364 | `BSTempEffectSimpleDecal::~BSTempEffectSimpleDecal` |
 | 0x4b3210 | 1078 | `BSTempEffectSimpleDecal::CollectTriangles` |
 | 0x5282a0 | 1540 | `TESWaterReflections::UpdateActor` |
 | 0x52afb0 | 4219 | `TESWaterSystem::AddWater` |
@@ -180,7 +173,6 @@ layouts remain open until reconstructed and compared.
 | 0x9666f0 | 408 | `MistMenu::RotateLoadScreenModel` |
 | 0x96b140 | 817 | `MenuEventHandler::ProcessThumbstick` |
 | 0x96b4e0 | 741 | `MenuEventHandler::ProcessMouseMove` |
-| 0x99f000 | 357 | `MapMenu::dtor` |
 | 0xa00f50 | 288 | `papyrus::Actor::IsEquipped` |
 | 0xcd7cc0 | 896 | `BSXAudio2Audio::CreateMonitor` |
 | 0xcdadb0 | 792 | `BSXAudio2GameSound::dtor` |
@@ -196,9 +188,6 @@ layouts remain open until reconstructed and compared.
 | 0xd51380 | 1966 | `GFxMovieRoot::Restart` |
 | 0xd52f60 | 501 | `GFxMovieRoot::SetVariableArraySize` |
 | 0xd629d0 | 600 | `GFxSprite::SetFrame` |
-| 0xd672c0 | 284 | `GASMovieClipObject::Set__proto__` |
-| 0xd956a0 | 681 | `NiControllerSequence::ResolveTransformInterpolators` |
-| 0xe13130 | 318 | `BSWin32MouseDevice::Poll` |
 | 0xebee50 | 773 | `BSFile::ReadWString` |
 | 0xef1e50 | 704 | `BSTriShape::SaveBinary` |
 | 0xef9cc0 | 1083 | `NiGeometryData::LoadBinary` |
@@ -213,7 +202,6 @@ layouts remain open until reconstructed and compared.
 | 0x1170450 | 616 | `BSScaleformManager::IsValidName` |
 | 0x1181790 | 1044 | `GFxDrawTextImpl::Display` |
 | 0x11b4a80 | 656 | `BSMusicManager::Handle` |
-| 0x1205300 | 396 | `BSPathBuilder::FindLoadedVirtualNodeRange` |
 | 0x1205d20 | 2597 | `BSPathBuilder::RunRaycastSearch` |
 | 0x1206750 | 3279 | `BSPathBuilder::BuildPath` |
 | 0x1493250 | 1529 | `ObjectTypeInfo::ReleaseData` |
