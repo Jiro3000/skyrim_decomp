@@ -100,7 +100,6 @@ layouts remain open until reconstructed and compared.
 | 0x3b3a80 | 2327 | `TESFaction::Load` |
 | 0x3b6a20 | 442 | `TESIdleForm::~TESIdleForm` |
 | 0x3c0080 | 258 | `TESNPC::UpdateNeck` |
-| 0x3c4080 | 803 | `TESObjectARMO::InitWornArmor` |
 | 0x3c7b10 | 2285 | `TESNPC::LoadGame` |
 | 0x3ce450 | 1355 | `NavMeshInfoMap::GetPlayable` |
 | 0x3cf3a0 | 1252 | `NavMeshInfoMap::IsBoundObject` |

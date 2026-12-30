@@ -125096,6 +125096,9 @@
 {"id":"sse-steam-1-7-104-0xc0ce00","build_id":"sse-steam-1-7-104","rva":12635648,"size":472,"status":"matched","name":"Functionc0ce00","name_origin":"GUESS","name_source":"@b8ef8e45","owner":"claim-time","evidence":"reports/sse-steam-1-7-104/0xc0ce00.json","report":"reports/sse-steam-1-7-104/0xc0ce00.json"},
 {"id":"sse-steam-1-7-104-0xc58660","build_id":"sse-steam-1-7-104","rva":12944992,"size":478,"status":"matched","name":"Functionc58660","name_origin":"GUESS","name_source":"@b8ef8e45","owner":"claim-time","evidence":"reports/sse-steam-1-7-104/0xc58660.json","report":"reports/sse-steam-1-7-104/0xc58660.json"},
 {"id":"sse-steam-1-7-104-0x200010","build_id":"sse-steam-1-7-104","rva":2097168,"size":330,"status":"matched","name":"BGSDecalManager::Function200010","name_origin":"GUESS","name_source":"@a4e2287c","owner":"claim-time","evidence":"reports/sse-steam-1-7-104/0x200010.json","report":"reports/sse-steam-1-7-104/0x200010.json"},
+{"id":"sse-steam-1-7-104-0x3c4080","build_id":"sse-steam-1-7-104","rva":3948672,"size":803,"status":"matched","name":"TESNPC::Function3c4080","name_origin":"GUESS","name_source":"@a4e2287c","owner":"claim-time","evidence":"reports/sse-steam-1-7-104/0x3c4080.json","report":"reports/sse-steam-1-7-104/0x3c4080.json"},
+{"id":"sse-steam-1-7-104-0x47ccc0","build_id":"sse-steam-1-7-104","rva":4705472,"size":776,"status":"matched","name":"BGSProcedurePursue::Function47ccc0","name_origin":"GUESS","name_source":"@a4e2287c","owner":"claim-time","evidence":"reports/sse-steam-1-7-104/0x47ccc0.json","report":"reports/sse-steam-1-7-104/0x47ccc0.json"},
+{"id":"sse-steam-1-7-104-0x8d9bb0","build_id":"sse-steam-1-7-104","rva":9280432,"size":234,"status":"matched","name":"Character::Function8d9bb0","name_origin":"GUESS","name_source":"@a4e2287c","owner":"claim-time","evidence":"reports/sse-steam-1-7-104/0x8d9bb0.json","report":"reports/sse-steam-1-7-104/0x8d9bb0.json"},
 {"id":"sse-steam-1-7-104-0x150390","build_id":"sse-steam-1-7-104","rva":1377168,"size":867,"status":"mapped","name":"BGSScene::Copy","name_origin":"CRASHLOGGER_PDB","name_source":"@@1899f86f","owner":"Jiro3000","evidence":"findings/crashlogger-residual-mapping.md"},
 {"id":"sse-steam-1-7-104-0x164630","build_id":"sse-steam-1-7-104","rva":1459760,"size":265,"status":"mapped","name":"ExtraDataList::IsWorn","name_origin":"CRASHLOGGER_PDB","name_source":"@@1899f86f","owner":"Jiro3000","evidence":"findings/crashlogger-residual-mapping.md"},
 {"id":"sse-steam-1-7-104-0x1675c0","build_id":"sse-steam-1-7-104","rva":1471936,"size":665,"status":"mapped","name":"ExtraDataList::SetLinkedRef","name_origin":"CRASHLOGGER_PDB","name_source":"@@1899f86f","owner":"Jiro3000","evidence":"findings/crashlogger-residual-mapping.md"},
@@ -125153,7 +125156,6 @@
 {"id":"sse-steam-1-7-104-0x3b3a80","build_id":"sse-steam-1-7-104","rva":3881600,"size":2327,"status":"mapped","name":"TESFaction::Load","name_origin":"CRASHLOGGER_PDB","name_source":"@@1899f86f","owner":"Jiro3000","evidence":"findings/crashlogger-residual-mapping.md"},
 {"id":"sse-steam-1-7-104-0x3b6a20","build_id":"sse-steam-1-7-104","rva":3893792,"size":442,"status":"mapped","name":"TESIdleForm::~TESIdleForm","name_origin":"CRASHLOGGER_PDB","name_source":"@@1899f86f","owner":"Jiro3000","evidence":"findings/crashlogger-residual-mapping.md"},
 {"id":"sse-steam-1-7-104-0x3c0080","build_id":"sse-steam-1-7-104","rva":3932288,"size":258,"status":"mapped","name":"TESNPC::UpdateNeck","name_origin":"CRASHLOGGER_PDB","name_source":"@@1899f86f","owner":"Jiro3000","evidence":"findings/crashlogger-residual-mapping.md"},
-{"id":"sse-steam-1-7-104-0x3c4080","build_id":"sse-steam-1-7-104","rva":3948672,"size":803,"status":"mapped","name":"TESObjectARMO::InitWornArmor","name_origin":"CRASHLOGGER_PDB","name_source":"@@1899f86f","owner":"Jiro3000","evidence":"findings/crashlogger-residual-mapping.md"},
 {"id":"sse-steam-1-7-104-0x3c7b10","build_id":"sse-steam-1-7-104","rva":3963664,"size":2285,"status":"mapped","name":"TESNPC::LoadGame","name_origin":"CRASHLOGGER_PDB","name_source":"@@1899f86f","owner":"Jiro3000","evidence":"findings/crashlogger-residual-mapping.md"},
 {"id":"sse-steam-1-7-104-0x3ce450","build_id":"sse-steam-1-7-104","rva":3990608,"size":1355,"status":"mapped","name":"NavMeshInfoMap::GetPlayable","name_origin":"CRASHLOGGER_PDB","name_source":"@@1899f86f","owner":"Jiro3000","evidence":"findings/crashlogger-residual-mapping.md"},
 {"id":"sse-steam-1-7-104-0x3cf3a0","build_id":"sse-steam-1-7-104","rva":3994528,"size":1252,"status":"mapped","name":"NavMeshInfoMap::IsBoundObject","name_origin":"CRASHLOGGER_PDB","name_source":"@@1899f86f","owner":"Jiro3000","evidence":"findings/crashlogger-residual-mapping.md"},
@@ -125306,7 +125308,7 @@
     "notes": "Inventory and exclusions have not been established. No completion percentage is meaningful yet."
   },
   "target_build_id": "sse-steam-1-7-104",
-  "updated_at": "2026-12-30T04:32:21Z",
+  "updated_at": "2026-12-30T04:38:55Z",
   "work_items": [
     {
       "id": "pin-target",
